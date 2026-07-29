@@ -38,3 +38,11 @@
 
 # git clone <link_to_repository> - скачивание/клонирование указанного репозитроия
 
+# .gitigore - файл со списком директорий/файлов для игнорирования git 
+
+import os
+
+print(os.environ['PASSWORD'])
+print(os.environ['USERNAME'])
+
+
